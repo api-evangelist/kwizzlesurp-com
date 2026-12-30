@@ -1,4 +1,4 @@
-# AILeadz
+# Kwizzle / SEVTECH
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,130 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AILeadz is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://kwizzlesurp.com/
+KwizzleSurp (also known as SEVTECH) operates a Predictive Crypto Intelligence Hub for AI agents, offering on‑chain market intelligence, x402 monetized API access, and autonomous trading data infrastructure on Base. It provides tools such as real‑time price fetch, volatility analysis, sentiment aggregation, risk scoring, and market report generation, targeting financial market analysis and AI‑driven autonomous commerce.
+
+**Areas:** Crypto · AI · Finance · Market-Intelligence · MCP
+
+## Kwizzle / SEVTECH on APIs.io
+
+Everything profiled for Kwizzle / SEVTECH is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kwizzlesurp-com/](https://apis.io/providers/kwizzlesurp-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [Kwizzle / SEVTECH Agent API](https://apis.io/apis/kwizzlesurp-com/kwizzlesurp-com-agent-api/) — The agent API from Kwizzle / SEVTECH, for agent.
+- [Kwizzle / SEVTECH Base API](https://apis.io/apis/kwizzlesurp-com/kwizzlesurp-com-base-api/) — The Base API from Kwizzle / SEVTECH, for base.
+- [Kwizzle / SEVTECH Health API](https://apis.io/apis/kwizzlesurp-com/kwizzlesurp-com-health-api/) — The Health API from Kwizzle / SEVTECH, for health.
+- [Kwizzle / SEVTECH Llms.txt API](https://apis.io/apis/kwizzlesurp-com/kwizzlesurp-com-llms-txt-api/) — The Llms.txt API from Kwizzle / SEVTECH, for llms.txt.
+- [Kwizzle / SEVTECH Mn API](https://apis.io/apis/kwizzlesurp-com/kwizzlesurp-com-mn-api/) — The Mn API from Kwizzle / SEVTECH, for mn.
+- [Kwizzle / SEVTECH Pulse API](https://apis.io/apis/kwizzlesurp-com/kwizzlesurp-com-pulse-api/) — The Pulse API from Kwizzle / SEVTECH, for pulse.
+- [Kwizzle / SEVTECH Robots.txt API](https://apis.io/apis/kwizzlesurp-com/kwizzlesurp-com-robots-txt-api/) — The Robots.txt API from Kwizzle / SEVTECH, for robots.txt.
+- [Kwizzle / SEVTECH Swarm API](https://apis.io/apis/kwizzlesurp-com/kwizzlesurp-com-swarm-api/) — The Swarm API from Kwizzle / SEVTECH, for swarm.
+- [Kwizzle / SEVTECH Tasks API](https://apis.io/apis/kwizzlesurp-com/kwizzlesurp-com-tasks-api/) — The tasks API from Kwizzle / SEVTECH, for tasks.
+- [Kwizzle / SEVTECH Us City Compliance API](https://apis.io/apis/kwizzlesurp-com/kwizzlesurp-com-us-city-compliance-api/) — The us-city-compliance API from Kwizzle / SEVTECH, for us-city-compliance.
+- [Kwizzle / SEVTECH .well Known API](https://apis.io/apis/kwizzlesurp-com/kwizzlesurp-com-well-known-api/) — The .well Known API from Kwizzle / SEVTECH, for .well known.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Kwizzle / SEVTECH Agentic Access](https://apis.io/agentic-access/kwizzlesurp-com/kwizzlesurp-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Kwizzlesurp Com Context](https://apis.io/jsonld/kwizzlesurp-com/kwizzlesurp-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Kwizzle / SEVTECH API Rules](https://apis.io/rules/kwizzlesurp-com/kwizzlesurp-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Kwizzle / SEVTECH Authentication](https://apis.io/security/kwizzlesurp-com/kwizzlesurp-com-authentication/)
+- [Kwizzle / SEVTECH Domain Security](https://apis.io/security/kwizzlesurp-com/kwizzlesurp-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://kwizzlesurp.com/)
+- [Documentation](https://kwizzlesurp.com/docs/)
+- [API reference](https://kwizzlesurp.com/docs/)
+- [GitHub](https://github.com/kwizzlesurp10-ctrl)
+
+## API Evangelist rating
+
+**Kin Score 39.8** — developing · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 61.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 34.2 |
+| Access clarity | 0.0 |
+
+**Agent readiness 44.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | full |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 10.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kwizzlesurp-com/](https://apis.io/providers/kwizzlesurp-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Kwizzle / SEVTECH: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/kwizzlesurp-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
